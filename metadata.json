@@ -1,0 +1,5 @@
+{
+  "name": "QuickShift Commercial Calculator",
+  "description": "A commercial calculator for shipping aggregators to manage buying rates and calculate selling rates/margins in INR.",
+  "requestFramePermissions": []
+}
